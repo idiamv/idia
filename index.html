@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title id="seo-title">ID:IA Marketing Visual — Mais que design. Identidade.</title>
+    <meta name="description" id="seo-description" content="ID:IA Marketing Visual. Não criamos o que todos veem. Revelamos o que torna sua marca única. Identidade Visual, Sites Profissionais, Branding e Estratégia Criativa.">
+    <meta name="keywords" content="marketing visual, identidade visual, branding, design de logotipo, sites profissionais, design premium, idia marketing visual, sorocaba, design de marcas, design de embalagem">
+    <meta name="author" content="ID:IA Marketing Visual">
+    
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.idia.marketing.visual/">
+    <meta property="og:title" id="og-title" content="ID:IA Marketing Visual — Mais que design. Identidade.">
+    <meta property="og:description" id="og-description" content="Não criamos o que todos veem. Revelamos o que torna sua marca única. Identidade Visual, Sites Profissionais e Branding.">
+    <meta property="og:image" content="logo-idia.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" id="twitter-title" content="ID:IA Marketing Visual — Mais que design. Identidade.">
+    <meta property="twitter:description" id="twitter-description" content="Não criamos o que todos veem. Revelamos o que torna sua marca única.">
+    <meta property="twitter:image" content="logo-idia.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo-idia.png">
+
+    <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Background Glows -->
+    <div class="glow-bg">
+        <div class="glow-sphere glow-1"></div>
+        <div class="glow-sphere glow-2"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#home" class="logo-link" aria-label="ID:IA Marketing Visual Home">
+                <img src="logo-idia.png" alt="ID:IA Marketing Visual Logo" class="header-logo">
+                <span class="logo-text">ID:IA <span class="sub-text">Marketing Visual</span></span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav" aria-label="Desktop Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav_home">Início</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav_about">Sobre</a></li>
+                    <li><a href="#manifesto" class="nav-link" data-i18n="nav_manifesto">Manifesto</a></li>
+                    <li><a href="#services" class="nav-link" data-i18n="nav_services">Serviços</a></li>
+                    <li><a href="#portfolio" class="nav-link" data-i18n="nav_portfolio">Portfólio</a></li>
+                    <li><a href="#why-choose-us" class="nav-link" data-i18n="nav_why_us">Por Que Nós</a></li>
+                    <li><a href="#founder" class="nav-link" data-i18n="nav_founder">Fundador</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contato</a></li>
+                </ul>
+            </nav>
+
+            <!-- Action Area (Languages & Contact Button) -->
+            <div class="header-actions">
+                <!-- Language Selector -->
+                <div class="lang-selector" aria-label="Language Selector">
+                    <button class="lang-btn active" data-lang="pt-br" aria-label="Alterar idioma para Português">PT-BR</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="en" aria-label="Change language to English">EN</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="es" aria-label="Cambiar idioma a Español">ES</button>
+                </div>
+
+                <a href="https://wa.me/5515992777709" target="_blank" rel="noopener noreferrer" class="nav-cta-btn" id="nav-cta-whatsapp">
+                    <svg class="whatsapp-icon-small" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.993L2 22l5.13-1.347a9.923 9.923 0 0 0 4.887 1.29h.005c5.505 0 9.988-4.478 9.989-9.985 0-2.669-1.038-5.176-2.925-7.064C17.199 3.007 14.69 2 12.012 2zm5.748 14.19c-.316.892-1.543 1.636-2.128 1.74-.537.097-1.238.137-3.483-.794-2.871-1.19-4.708-4.113-4.85-4.305-.143-.192-1.164-1.548-1.164-2.953 0-1.405.736-2.097 1.002-2.376.265-.279.578-.349.77-.349.193 0 .386.002.553.01.173.008.406-.065.633.456.233.535.8 1.947.87 2.087.07.14.116.303.023.49-.092.186-.14.302-.279.465-.14.163-.293.363-.418.488-.14.14-.286.293-.123.573.163.28 1.229 2.023 2.64 3.28 1.815 1.616 3.342 2.118 3.81 2.327.466.21.745.163.955-.08.21-.244.896-1.047 1.14-1.407.243-.36.488-.302.825-.175.337.128 2.14 1.01 2.512 1.196.372.186.62.279.712.43.093.15.093.872-.223 1.764z"/>
+                    </svg>
+                    <span>Fale Conosco</span>
+                </a>
+            </div>
+
+            <!-- Hamburger Button for Mobile -->
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-expanded="false" aria-label="Toggle navigation menu">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu" id="mobile-menu">
+            <nav aria-label="Mobile Navigation">
+                <ul class="mobile-nav-list">
+                    <li><a href="#home" class="mobile-nav-link" data-i18n="nav_home">Início</a></li>
+                    <li><a href="#about" class="mobile-nav-link" data-i18n="nav_about">Sobre</a></li>
+                    <li><a href="#manifesto" class="mobile-nav-link" data-i18n="nav_manifesto">Manifesto</a></li>
+                    <li><a href="#services" class="mobile-nav-link" data-i18n="nav_services">Serviços</a></li>
+                    <li><a href="#portfolio" class="mobile-nav-link" data-i18n="nav_portfolio">Portfólio</a></li>
+                    <li><a href="#why-choose-us" class="mobile-nav-link" data-i18n="nav_why_us">Por Que Nós</a></li>
+                    <li><a href="#founder" class="mobile-nav-link" data-i18n="nav_founder">Fundador</a></li>
+                    <li><a href="#contact" class="mobile-nav-link" data-i18n="nav_contact">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-actions">
+                <div class="lang-selector-mobile" aria-label="Mobile Language Selector">
+                    <button class="lang-btn active" data-lang="pt-br">PT-BR</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="es">ES</button>
+                </div>
+                <a href="https://wa.me/5515992777709" target="_blank" rel="noopener noreferrer" class="mobile-cta-btn">
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Section 1: Hero -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-image" id="hero-bg-image"></div>
+            <canvas id="hero-canvas" class="hero-canvas"></canvas>
+            <div class="hero-content container">
+                <div class="hero-logo-wrapper reveal-slide-up">
+                    <img src="logo-idia.png" alt="ID:IA Marketing Visual Logo" class="hero-main-logo">
+                </div>
+                <h1 class="hero-headline reveal-slide-up" data-i18n="hero_title">
+                    Não criamos o que todos veem.<br>Revelamos o que torna sua marca única.
+                </h1>
+                <p class="hero-subtitle reveal-slide-up" data-i18n="hero_subtitle">
+                    Toda marca já tem uma identidade. Nosso trabalho é revelá-la.
+                </p>
+                <div class="hero-cta-buttons reveal-slide-up">
+                    <a href="#services" class="btn btn-primary" data-i18n="hero_btn_services">Nossos Serviços</a>
+                    <a href="https://wa.me/5515992777709" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="hero-btn-whatsapp">
+                        <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.993L2 22l5.13-1.347a9.923 9.923 0 0 0 4.887 1.29h.005c5.505 0 9.988-4.478 9.989-9.985 0-2.669-1.038-5.176-2.925-7.064C17.199 3.007 14.69 2 12.012 2zm5.748 14.19c-.316.892-1.543 1.636-2.128 1.74-.537.097-1.238.137-3.483-.794-2.871-1.19-4.708-4.113-4.85-4.305-.143-.192-1.164-1.548-1.164-2.953 0-1.405.736-2.097 1.002-2.376.265-.279.578-.349.77-.349.193 0 .386.002.553.01.173.008.406-.065.633.456.233.535.8 1.947.87 2.087.07.14.116.303.023.49-.092.186-.14.302-.279.465-.14.163-.293.363-.418.488-.14.14-.286.293-.123.573.163.28 1.229 2.023 2.64 3.28 1.815 1.616 3.342 2.118 3.81 2.327.466.21.745.163.955-.08.21-.244.896-1.047 1.14-1.407.243-.36.488-.302.825-.175.337.128 2.14 1.01 2.512 1.196.372.186.62.279.712.43.093.15.093.872-.223 1.764z"/>
+                        </svg>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="mouse-icon">
+                    <span class="mouse-wheel"></span>
+                </span>
+                <span class="scroll-text" data-i18n="scroll_down">Role para baixo</span>
+            </div>
+        </section>
+
+        <!-- Section 2: About -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container grid-two-cols">
+                <div class="about-header-wrapper">
+                    <span class="section-pretitle" data-i18n="about_pretitle">A ID:IA</span>
+                    <h2 class="section-title" data-i18n="about_title">Mais que design.<br>Identidade.</h2>
+                </div>
+                <div class="about-content-wrapper">
+                    <p class="lead-text" data-i18n="about_lead">
+                        A ID:IA Marketing Visual é um estúdio de design e branding premium dedicado a revelar a essência única de cada marca. Acreditamos que a identidade não é algo que se inventa, mas algo que se descobre e se lapida.
+                    </p>
+                    <p class="body-text" data-i18n="about_body">
+                        Desenvolvemos marcas inteligentes, elegantes e confiantes. Nosso processo une sensibilidade estética, rigor técnico e estratégia de mercado. Através de soluções exclusivas, criamos pontos de contato que comunicam autoridade e diferenciam o seu negócio em um mercado saturado.
+                    </p>
+                    <div class="services-chips-wrapper">
+                        <span class="service-chip" data-i18n="service_chip1">Identidade Visual</span>
+                        <span class="service-chip" data-i18n="service_chip2">Design de Logotipo</span>
+                        <span class="service-chip" data-i18n="service_chip3">Sites Profissionais</span>
+                        <span class="service-chip" data-i18n="service_chip4">Branding</span>
+                        <span class="service-chip" data-i18n="service_chip5">Design de Marketing</span>
+                        <span class="service-chip" data-i18n="service_chip6">Estratégia Criativa</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Manifesto -->
+        <section id="manifesto" class="manifesto-section">
+            <div class="manifesto-bg-decor"></div>
+            <div class="container manifesto-outer-wrapper">
+                <span class="section-pretitle text-center" data-i18n="manifesto_pretitle">Nosso Manifesto</span>
+                <div class="manifesto-editorial-grid">
+                    <p class="manifesto-line reveal-line" data-i18n="manifesto_line1">"Acreditamos que toda grande marca já tem uma identidade.</p>
+                    <p class="manifesto-line reveal-line" data-i18n="manifesto_line2">Não começamos com software.</p>
+                    <p class="manifesto-line reveal-line" data-i18n="manifesto_line3">Começamos com observação.</p>
+                    <p class="manifesto-line reveal-line" data-i18n="manifesto_line4">Não seguimos tendências.</p>
+                    <p class="manifesto-line reveal-line" data-i18n="manifesto_line5">Buscamos significado.</p>
+                    <p class="manifesto-line reveal-line" data-i18n="manifesto_line6">Não criamos o que todos veem.</p>
+                    <p class="manifesto-line reveal-line" data-i18n="manifesto_line7">Revelamos o que torna cada marca única.</p>
+                    <p class="manifesto-line reveal-line" data-i18n="manifesto_line8">Antes de desenhar...</p>
+                    <p class="manifesto-line reveal-line highlights" data-i18n="manifesto_line9">Aprendemos a ver."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Services -->
+        <section id="services" class="services-section scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-pretitle" data-i18n="services_pretitle">Soluções Criativas</span>
+                    <h2 class="section-title" data-i18n="services_title">Nossos Serviços</h2>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card" data-tilt>
+                        <div class="card-glow"></div>
+                        <div class="service-card-content">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122A3 3 0 0 0 12 17.5a3 3 0 0 0 2.47-1.378M18 10a6 6 0 0 1-12 0c0-1.8 1-3.3 2.5-4 .8-.37 1.7-.6 2.5-.6s1.7.23 2.5.6c1.5.7 2.5 2.2 2.5 4Z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.5v3.5m0-7.5V10m-3 3h6" />
+                                </svg>
+                            </div>
+                            <h3 class="service-card-title" data-i18n="service_title_1">Identidade Visual</h3>
+                            <p class="service-card-desc" data-i18n="service_desc_1">Criação de sistemas visuais completos, paletas de cores, tipografia e diretrizes de marca que transmitem elegância.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card" data-tilt>
+                        <div class="card-glow"></div>
+                        <div class="service-card-content">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M2 12h20M12 12l5.5-5.5M12 12L6.5 17.5M12 12l5.5 5.5M12 12L6.5 6.5" />
+                                </svg>
+                            </div>
+                            <h3 class="service-card-title" data-i18n="service_title_2">Design de Logotipo</h3>
+                            <p class="service-card-desc" data-i18n="service_desc_2">Marcas icônicas, memoráveis e atemporais desenvolvidas sob medida para sintetizar a essência da sua marca.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card" data-tilt>
+                        <div class="card-glow"></div>
+                        <div class="service-card-content">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5" />
+                                </svg>
+                            </div>
+                            <h3 class="service-card-title" data-i18n="service_title_3">Sites Profissionais</h3>
+                            <p class="service-card-desc" data-i18n="service_desc_3">Desenvolvimento de portfólios e páginas institucionais com design premium, responsivas e otimizadas para SEO.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card" data-tilt>
+                        <div class="card-glow"></div>
+                        <div class="service-card-content">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                                </svg>
+                            </div>
+                            <h3 class="service-card-title" data-i18n="service_title_4">Branding</h3>
+                            <p class="service-card-desc" data-i18n="service_desc_4">Gestão de marca para alinhar propósito, comunicação visual e posicionamento estratégico para o seu negócio.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card" data-tilt>
+                        <div class="card-glow"></div>
+                        <div class="service-card-content">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.9 2.9m-18 1.5h16.5m-16.5 0a2.25 2.25 0 002.25 2.25h13.5a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0018 4.5H6a2.25 2.25 0 00-2.25 2.25v10.5m1.5-10.5h.008v.008H4.5V6.75zm3 0h.008v.008H7.5V6.75zm3 0h.008v.008h-.008V6.75z" />
+                                </svg>
+                            </div>
+                            <h3 class="service-card-title" data-i18n="service_title_5">Design de Marketing</h3>
+                            <p class="service-card-desc" data-i18n="service_desc_5">Materiais corporativos digitais ou impressos de alto padrão para campanhas que convertem e valorizam a marca.</p>
+                        </div>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card" data-tilt>
+                        <div class="card-glow"></div>
+                        <div class="service-card-content">
+                            <div class="service-icon-wrapper">
+                                <svg class="service-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 0 0 .495-7.467 5.99 5.99 0 0 0-1.925 3.546 5.974 5.974 0 0 1-2.133-1A3.75 3.75 0 0 0 12 18Z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                                </svg>
+                            </div>
+                            <h3 class="service-card-title" data-i18n="service_title_6">Consultoria Criativa</h3>
+                            <p class="service-card-desc" data-i18n="service_desc_6">Análise criativa e direcionamento estratégico para alinhar sua expressão estética com as metas de negócio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Portfolio -->
+        <section id="portfolio" class="portfolio-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-pretitle" data-i18n="portfolio_pretitle">Nosso Trabalho</span>
+                    <h2 class="section-title" data-i18n="portfolio_title">Projetos em Destaque</h2>
+                </div>
+                
+                <div class="portfolio-grid">
+                    <!-- Project 1 -->
+                    <article class="portfolio-card">
+                        <div class="portfolio-img-container">
+                            <img src="dior-home.jpg" alt="DiOr Viagens - Home" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-tag" data-i18n="port_tag_web">Web Design</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="portfolio-card">
+                        <div class="portfolio-img-container">
+                            <img src="dior-about.jpg" alt="DiOr Viagens - Quem Somos" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-tag" data-i18n="port_tag_web">Web Design</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="portfolio-card">
+                        <div class="portfolio-img-container">
+                            <img src="dior-meaning.jpg" alt="DiOr Viagens - Conceito" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-tag" data-i18n="port_tag_web">Web Design</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Case Study Details & Links -->
+                <div class="portfolio-case-details text-center scroll-reveal">
+                    <h3 class="case-client-title">DiOr Viagens</h3>
+                    <p class="case-client-text" data-i18n="portfolio_case_text">Viva o extraordinário. Um website sob medida desenvolvido para traduzir mais de três décadas de excelência em consultoria de viagens de luxo e roteiros que iluminam vidas.</p>
+                    <div class="case-links-wrapper">
+                        <a href="https://www.diorviagens.com" target="_blank" rel="noopener noreferrer" class="case-link-btn btn-website">
+                            <svg class="case-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="2" y1="12" x2="22" y2="12"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                            <span>www.diorviagens.com</span>
+                        </a>
+                        <a href="https://www.instagram.com/diorviagens/" target="_blank" rel="noopener noreferrer" class="case-link-btn btn-instagram">
+                            <svg class="case-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                            <span>@diorviagens</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Why Choose Us -->
+        <section id="why-choose-us" class="why-us-section scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-pretitle" data-i18n="why_pretitle">Diferenciais</span>
+                    <h2 class="section-title" data-i18n="why_title">Por Que Nos Escolher</h2>
+                </div>
+
+                <div class="why-us-grid">
+                    <!-- Detail 1 -->
+                    <div class="why-card">
+                        <span class="why-num">01</span>
+                        <h3 class="why-card-title" data-i18n="why_title_1">Pensamento Criativo</h3>
+                        <p class="why-card-desc" data-i18n="why_desc_1">Evitamos caminhos óbvios para criar soluções originais que destacam sua marca em um mercado saturado.</p>
+                    </div>
+
+                    <!-- Detail 2 -->
+                    <div class="why-card">
+                        <span class="why-num">02</span>
+                        <h3 class="why-card-title" data-i18n="why_title_2">Atenção ao Detalhe</h3>
+                        <p class="why-card-desc" data-i18n="why_desc_2">Cada pixel, combinação de cores e palavra é meticulosamente planejado e executado com rigor.</p>
+                    </div>
+
+                    <!-- Detail 3 -->
+                    <div class="why-card">
+                        <span class="why-num">03</span>
+                        <h3 class="why-card-title" data-i18n="why_title_3">Design Premium</h3>
+                        <p class="why-card-desc" data-i18n="why_desc_3">Estética sofisticada inspirada no minimalismo editorial, na arquitetura e nas marcas globais de luxo.</p>
+                    </div>
+
+                    <!-- Detail 4 -->
+                    <div class="why-card">
+                        <span class="why-num">04</span>
+                        <h3 class="why-card-title" data-i18n="why_title_4">Tecnologia Moderna</h3>
+                        <p class="why-card-desc" data-i18n="why_desc_4">Desenvolvimento limpo, sites extremamente rápidos, seguros e otimizados para todos os dispositivos.</p>
+                    </div>
+
+                    <!-- Detail 5 -->
+                    <div class="why-card">
+                        <span class="why-num">05</span>
+                        <h3 class="why-card-title" data-i18n="why_title_5">Processo Centrado no Humano</h3>
+                        <p class="why-card-desc" data-i18n="why_desc_5">Ouvimos com empatia para traduzir a verdadeira história da sua empresa em um design que ressoa nas pessoas.</p>
+                    </div>
+
+                    <!-- Detail 6 -->
+                    <div class="why-card">
+                        <span class="why-num">06</span>
+                        <h3 class="why-card-title" data-i18n="why_title_6">Branding Estratégico</h3>
+                        <p class="why-card-desc" data-i18n="why_desc_6">Não projetamos apenas por estética. Conectamos beleza visual aos objetivos e resultados reais de negócios.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Founder -->
+        <section id="founder" class="founder-section scroll-reveal">
+            <div class="container grid-two-cols">
+                <div class="founder-image-wrapper">
+                    <img src="founder.jpg" alt="Founder of ID:IA Marketing Visual" class="founder-img">
+                    <blockquote class="founder-quote">
+                        <p data-i18n="founder_quote_text">"Antes de desenhar, é fundamental aprender a enxergar as nuances invisíveis ao cotidiano corrido."</p>
+                    </blockquote>
+                </div>
+                <div class="founder-text-column">
+                    <span class="section-pretitle" data-i18n="founder_pretitle">O Fundador</span>
+                    <h2 class="section-title" data-i18n="founder_title">A Arte de Observar</h2>
+                    <p class="body-text" data-i18n="founder_bio_1">
+                        Desenvolvi minha filosofia criativa ao longo de anos dedicados à fotografia profissional. Minha maior inspiração sempre foi observar os pequenos detalhes que a maioria das pessoas ignora em sua rotina rápida — a refração da luz, a geometria das sombras e a verdade oculta nas entrelinhas.
+                    </p>
+                    <p class="body-text" data-i18n="founder_bio_2">
+                        Essa sensibilidade visual e atenção minuciosa ao que é invisível à primeira vista agora guiam cada projeto que realizamos na ID:IA Marketing Visual. Acreditamos que a verdadeira beleza e força de uma marca estão nos detalhes que revelam sua verdade mais profunda. Não criamos identidades artificiais; revelamos a essência autêntica que já existia nela.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Call to Action -->
+        <section class="cta-section scroll-reveal">
+            <div class="cta-gradient-glow"></div>
+            <div class="container text-center cta-inner">
+                <h2 class="cta-headline" data-i18n="cta_title">Pronto para revelar a identidade da sua marca?</h2>
+                <div class="cta-buttons">
+                    <a href="https://wa.me/5515992777709" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="cta-whatsapp">
+                        <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.993L2 22l5.13-1.347a9.923 9.923 0 0 0 4.887 1.29h.005c5.505 0 9.988-4.478 9.989-9.985 0-2.669-1.038-5.176-2.925-7.064C17.199 3.007 14.69 2 12.012 2zm5.748 14.19c-.316.892-1.543 1.636-2.128 1.74-.537.097-1.238.137-3.483-.794-2.871-1.19-4.708-4.113-4.85-4.305-.143-.192-1.164-1.548-1.164-2.953 0-1.405.736-2.097 1.002-2.376.265-.279.578-.349.77-.349.193 0 .386.002.553.01.173.008.406-.065.633.456.233.535.8 1.947.87 2.087.07.14.116.303.023.49-.092.186-.14.302-.279.465-.14.163-.293.363-.418.488-.14.14-.286.293-.123.573.163.28 1.229 2.023 2.64 3.28 1.815 1.616 3.342 2.118 3.81 2.327.466.21.745.163.955-.08.21-.244.896-1.047 1.14-1.407.243-.36.488-.302.825-.175.337.128 2.14 1.01 2.512 1.196.372.186.62.279.712.43.093.15.093.872-.223 1.764z"/>
+                        </svg>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="https://www.instagram.com/idia_artevisual/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="cta-instagram">
+                        <svg class="instagram-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Contacts Grid -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container grid-three-cols text-center">
+                <div class="contact-card">
+                    <span class="contact-label" data-i18n="contact_phone_label">Telefone & WhatsApp</span>
+                    <a href="https://wa.me/5515992777709" target="_blank" class="contact-val">+55 (15) 99277-7709</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-label" data-i18n="contact_insta_label">Siga-nos</span>
+                    <a href="https://www.instagram.com/idia_artevisual/" target="_blank" class="contact-val">@idia_artevisual</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-label" data-i18n="contact_email_label">E-mail corporativo</span>
+                    <a href="mailto:idia.marketingvisual@gmail.com" class="contact-val">idia.marketingvisual@gmail.com</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top grid-two-cols">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo-link">
+                        <img src="logo-idia.png" alt="ID:IA Marketing Visual Logo" class="footer-logo">
+                        <span class="footer-logo-text">ID:IA <span class="sub-text">Marketing Visual</span></span>
+                    </a>
+                    <p class="footer-tagline" data-i18n="footer_tagline">"Mais do que design. Identidade."</p>
+                </div>
+                <div class="footer-quotes">
+                    <p class="quote-text italic" data-i18n="footer_quote1">"Antes de desenhar... aprendemos a ver."</p>
+                    <p class="quote-text italic-muted" data-i18n="footer_quote2">"Toda identidade já existe. Nosso trabalho é revelá-la."</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copy-text" data-i18n="footer_copy">© 2026 ID:IA Marketing Visual. Todos os direitos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="#home" class="footer-nav-link" data-i18n="nav_home">Início</a>
+                    <a href="#about" class="footer-nav-link" data-i18n="nav_about">Sobre</a>
+                    <a href="#services" class="footer-nav-link" data-i18n="nav_services">Serviços</a>
+                    <a href="#contact" class="footer-nav-link" data-i18n="nav_contact">Contato</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
