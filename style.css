@@ -609,8 +609,10 @@ h1, h2, h3, h4 {
 }
 
 .hero-main-logo {
-    height: 100px;
+    height: 200px;
+    max-height: 25vh;
     width: auto;
+    max-width: 90%;
     object-fit: contain;
 }
 
@@ -1463,6 +1465,10 @@ h1, h2, h3, h4 {
     }
     
     /* Hero */
+    .hero-main-logo {
+        height: 120px;
+    }
+
     .hero-headline {
         font-size: 2.2rem;
     }
