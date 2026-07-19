@@ -526,9 +526,19 @@ class AnimationManager {
     constructor() {
         this.initHeroParallax();
         this.initRevealObserver();
-        this.initManifestoObserver();
         this.initHeaderScroll();
         this.initSmoothScrollNavigation();
+        this.initScrollProgress();
+    }
+
+    initScrollProgress() {
+        const progressBar = document.getElementById('scroll-progress');
+        if (!progressBar) return;
+        window.addEventListener('scroll', () => {
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = scrollHeight > 0 ? (window.scrollY / scrollHeight) : 0;
+            progressBar.style.transform = `scaleX(${scrolled.toFixed(3)})`;
+        });
     }
 
     initHeroParallax() {
@@ -544,8 +554,8 @@ class AnimationManager {
     }
 
     initRevealObserver() {
-        // Observers for standard elements (about, services grid, why us, etc)
-        const revealElements = document.querySelectorAll('.scroll-reveal, .reveal-slide-up');
+        // Observers for standard elements (about, services grid, why us, manifesto lines, etc)
+        const revealElements = document.querySelectorAll('.scroll-reveal, .reveal-slide-up, .reveal-line');
         
         const observerOptions = {
             root: null,
@@ -563,31 +573,6 @@ class AnimationManager {
         }, observerOptions);
 
         revealElements.forEach(el => revealObserver.observe(el));
-    }
-
-    initManifestoObserver() {
-        // Manifesto lines activated based on scroll viewport position
-        const lines = document.querySelectorAll('.reveal-line');
-        
-        const lineObserverOptions = {
-            root: null,
-            threshold: 0.6, // Fire when 60% of the line is visible
-            rootMargin: '0px 0px -20% 0px'
-        };
-
-        const manifestoObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                } else {
-                    // Remove class when scrolled past to make it reactive, editorial, and interactive
-                    // Only remove if it scrolls back up, otherwise keep active. Let's keep it active for reading.
-                    // If you want it to fade in once, unobserve here. Let's keep it sticky-like for high-end feel.
-                }
-            });
-        }, lineObserverOptions);
-
-        lines.forEach(line => manifestoObserver.observe(line));
     }
 
     initHeaderScroll() {
@@ -751,7 +736,156 @@ class MobileMenuManager {
 }
 
 /* ==========================================================================
-   7. Application Bootstrapper
+   7. Advanced Technological Interactivity Classes
+   ========================================================================== */
+
+/**
+ * Magnetic Button Effect
+ * Pulls elements sutilmente towards the mouse cursor
+ */
+class MagneticEffect {
+    constructor() {
+        this.elements = document.querySelectorAll('[data-magnetic]');
+        if (window.innerWidth > 768) {
+            this.init();
+        }
+    }
+
+    init() {
+        this.elements.forEach(el => {
+            el.addEventListener('mousemove', (e) => {
+                const rect = el.getBoundingClientRect();
+                const x = e.clientX - (rect.left + rect.width / 2);
+                const y = e.clientY - (rect.top + rect.height / 2);
+
+                // Pull factor (0.35 offset translates to 35% movement towards mouse)
+                el.style.transform = `translate3d(${x * 0.35}px, ${y * 0.35}px, 0)`;
+
+                // Pull icon/text inside button sutilmente less (creates 3D parallax feel)
+                const inner = el.querySelector('span, svg');
+                if (inner) {
+                    inner.style.transform = `translate3d(${x * 0.15}px, ${y * 0.15}px, 0)`;
+                }
+            });
+
+            el.addEventListener('mouseleave', () => {
+                el.style.transform = 'translate3d(0, 0, 0)';
+                const inner = el.querySelector('span, svg');
+                if (inner) {
+                    inner.style.transform = 'translate3d(0, 0, 0)';
+                }
+            });
+        });
+    }
+}
+
+/**
+ * Text Decrypt Effect
+ * Scrambles characters on hover for a futuristic feel
+ */
+class DecryptEffect {
+    constructor() {
+        this.links = document.querySelectorAll('.nav-link, .footer-nav-link');
+        this.chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789@#$%&';
+        this.init();
+    }
+
+    init() {
+        this.links.forEach(link => {
+            let originalText = '';
+            let isAnimating = false;
+
+            link.addEventListener('mouseenter', () => {
+                if (isAnimating) return;
+                isAnimating = true;
+                originalText = link.textContent.trim();
+                let iterations = 0;
+
+                const interval = setInterval(() => {
+                    link.textContent = originalText
+                        .split('')
+                        .map((char, index) => {
+                            if (char === ' ') return ' ';
+                            if (index < iterations) {
+                                return originalText[index];
+                            }
+                            return this.chars[Math.floor(Math.random() * this.chars.length)];
+                        })
+                        .join('');
+
+                    if (iterations >= originalText.length) {
+                        clearInterval(interval);
+                        link.textContent = originalText;
+                        isAnimating = false;
+                    }
+                    iterations += 1/3;
+                }, 30);
+            });
+        });
+    }
+}
+
+/**
+ * Custom Fluid Cursor
+ * Custom mouse cursor following the mouse with lerp spring physics
+ */
+class CustomCursor {
+    constructor() {
+        this.dot = document.getElementById('cursor-dot');
+        this.outline = document.getElementById('cursor-outline');
+        if (!this.dot || !this.outline) return;
+
+        this.mouseX = 0;
+        this.mouseY = 0;
+        this.cursorX = 0;
+        this.cursorY = 0;
+
+        if (window.innerWidth > 768) {
+            this.init();
+        }
+    }
+
+    init() {
+        // Track mouse position
+        document.addEventListener('mousemove', (e) => {
+            this.mouseX = e.clientX;
+            this.mouseY = e.clientY;
+
+            // Instantly position the small dot
+            this.dot.style.left = `${this.mouseX}px`;
+            this.dot.style.top = `${this.mouseY}px`;
+        });
+
+        // Loop to animate the outline with inertia (linear interpolation)
+        const render = () => {
+            const lerpFactor = 0.12;
+            this.cursorX += (this.mouseX - this.cursorX) * lerpFactor;
+            this.cursorY += (this.mouseY - this.cursorY) * lerpFactor;
+
+            this.outline.style.left = `${this.cursorX}px`;
+            this.outline.style.top = `${this.cursorY}px`;
+
+            requestAnimationFrame(render);
+        };
+        requestAnimationFrame(render);
+
+        // Hover expand classes for links and interactive targets
+        const targets = document.querySelectorAll('a, button, .service-card, .founder-window, [data-magnetic], .lang-btn');
+        targets.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                this.dot.classList.add('hovered');
+                this.outline.classList.add('hovered');
+            });
+            el.addEventListener('mouseleave', () => {
+                this.dot.classList.remove('hovered');
+                this.outline.classList.remove('hovered');
+            });
+        });
+    }
+}
+
+/* ==========================================================================
+   8. Application Bootstrapper
    ========================================================================== */
 document.addEventListener('DOMContentLoaded', () => {
     // 1. Initialize translation manager (loads preferences, maps nodes, updates meta titles)
@@ -769,7 +903,16 @@ document.addEventListener('DOMContentLoaded', () => {
     // 5. Initialize hamburger toggle and responsive menu overlay
     new MobileMenuManager();
 
-    // 6. Force initial trigger for Hero reveal-slide-up elements on page ready
+    // 6. Initialize magnetic pulls on buttons
+    new MagneticEffect();
+
+    // 7. Initialize letter decrypt scramble on menu links
+    new DecryptEffect();
+
+    // 8. Initialize fluid cursor trail
+    new CustomCursor();
+
+    // 9. Force initial trigger for Hero reveal-slide-up elements on page ready
     setTimeout(() => {
         const heroElements = document.querySelectorAll('.hero-section .reveal-slide-up');
         heroElements.forEach(el => el.classList.add('active'));
