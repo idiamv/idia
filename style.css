@@ -1175,6 +1175,8 @@ h1, h2, h3, h4 {
     padding: 0.8rem 1.2rem;
     background: rgba(255, 255, 255, 0.02);
     border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    position: relative;
+    z-index: 2;
 }
 
 .window-dots {
@@ -1215,6 +1217,8 @@ h1, h2, h3, h4 {
     display: flex;
     justify-content: center;
     align-items: center;
+    position: relative;
+    z-index: 2;
 }
 
 .founder-img {

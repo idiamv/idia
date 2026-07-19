@@ -657,7 +657,7 @@ class AnimationManager {
    ========================================================================== */
 class CardInteractions {
     constructor() {
-        this.cards = document.querySelectorAll('.service-card');
+        this.cards = document.querySelectorAll('.service-card, .founder-window');
         this.initGlow();
         this.initTilt();
     }
